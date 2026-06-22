@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coffé Royale</title>
+
+<link rel="stylesheet" href="cssestilos.css">
+
+<style>
+.hero{
+    text-align:center;
+    padding:60px;
+    background:#0d0d0d;
+}
+
+.hero h1{
+    font-size:50px;
+    color:#d4af37;
+}
+
+.promos{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+    margin-top:30px;
+}
+
+.card{
+    background:#1a1a1a;
+    padding:20px;
+    border-radius:15px;
+    width:250px;
+    text-align:center;
+    box-shadow:0 0 15px rgba(212,175,55,0.3);
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.card h3{
+    color:#d4af37;
+}
+
+.card button{
+    margin-top:10px;
+    background:#d4af37;
+    border:none;
+    padding:10px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+/* Estilos añadidos para el logo en el header */
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.logo {
+    width: 80px; /* Tamaño de logo */
+    height: auto;
+    border-radius: 50%; /* Opcional: hace el logo circular */
+}
+</style>
+
+</head>
+<body>
+
+<header class="header">
+    <div class="header-content">
+        <img src="logo.jpeg" alt="Logo Coffé Royale" class="logo">
+        <div>
+            <h1>Coffé Royale</h1>
+            <p>Experiencia premium en café</p>
+        </div>
+    </div>
+</header>
+
+<nav>
+<ul>
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="servicios.html">Menú</a></li>
+    <li><a href="contacto.html">Contacto</a></li>
+</ul>
+</nav>
+
+<main>
+
+<section class="hero">
+    <h1>Bienvenido a Coffé Royale</h1>
+    <h3>Disfruta nuestros combos y promociones exclusivas</h3>
+</section>
+
+<section class="promos">
+
+    <div class="card">
+        <img src="https://images.pexels.com/photos/374885/pexels-photo-374885.jpeg">
+        <h3>Combo Desayuno</h3>
+        <p>Latte + Croissant</p>
+        <p><strong>$70</strong></p>
+        <p>Ahorra $10</p>
+        <button onclick="irMenu()">Ordenar</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.pexels.com/photos/291528/pexels-photo-291528.jpeg">
+        <h3>Combo Dulce</h3>
+        <p>Cappuccino + Cheesecake</p>
+        <p><strong>$95</strong></p>
+        <p>Ahorra $15</p>
+        <button onclick="irMenu()">Ordenar</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.pexels.com/photos/103566/pexels-photo-103566.jpeg">
+        <h3>Combo Frappé</h3>
+        <p>Frappé + Galletas</p>
+        <p><strong>$80</strong></p>
+        <p>Ahorra $10</p>
+        <button onclick="irMenu()">Ordenar</button>
+    </div>
+
+</section>
+
+</main>
+
+<script>
+function irMenu(){
+    window.location.href = "servicios.html";
+}
+</script>
+
+<footer>
+<p>© 2026 Coffé Royale</p>
+</footer>
+
+</body>
+</html>
